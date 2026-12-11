@@ -1,0 +1,52 @@
+Last login: Tue Dec  8 14:38:58 on ttys000
+➜  ~ cd '/Users/vijaykarthik/Programming/Sem-5/DSA-Exam' && python3 autocomplete_trie.py --demo
+================================================================
+CASE STUDY 27 - SEARCH AUTOCOMPLETE INDEX (TRIE DEMO)
+================================================================
+
+[Step 1] Loaded sample dictionary
+  distinct words = 26, insertions = 161, trie nodes = 86
+
+[Step 2] Exact search  search(word)
+  search('apple'   ) -> True
+  search('apples'  ) -> False
+  search('APPLE'   ) -> True
+  search('app'     ) -> True
+  search('appl'    ) -> False
+
+[Step 3] Starts-with  starts_with(prefix)
+  starts_with('app'   ) -> True
+  starts_with('ban'   ) -> True
+  starts_with('zebra' ) -> False
+  starts_with(''      ) -> False
+
+[Step 4] Suggestions for a prefix, ranked by frequency
+  prefix 'app': [('apple', 12), ('app', 8), ('application', 5), ('apply', 4)]
+  prefix 'car': [('car', 11), ('care', 7), ('card', 4), ('career', 3)]
+  prefix 'ba': [('banana', 9), ('band', 6), ('bandana', 2)]
+  prefix 'zebra': []
+  count_with_prefix('app') = 4 distinct words
+
+[Step 5] Frequency changes the ranking
+  before: [('cat', 13), ('car', 11), ('can', 10)]
+  after inserting 'career' 15 more times: [('career', 18), ('cat', 13), ('car', 11)]
+
+[Step 6] Delete removes one occurrence, then prunes nodes
+  delete('cat') -> True   (frequency 13 -> 12, word stays)
+  search('cat') after all deletions -> False
+  starts_with('cat') -> False, starts_with('ca') -> True
+  trie nodes: 86 -> 85 (unused nodes pruned)
+
+[Step 7] Boundary / invalid input handling
+  insert('')       -> False   (rejected)
+  insert('abc123') -> False   (digits rejected)
+  insert('APPLE')  -> True   (case folded, frequency now 13)
+  get_suggestions('') -> []
+
+[Step 8] Memory: shared prefixes are stored once
+  sum of word lengths if stored separately = 133 characters
+  letter nodes in trie (shared prefixes merged) = 84
+  characters saved by sharing prefixes = 36.8%
+
+Demo finished. Run without --demo for the interactive menu.
+➜  DSA-Exam

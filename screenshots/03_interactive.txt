@@ -1,0 +1,53 @@
+Last login: Tue Dec  8 14:39:01 on ttys002
+➜  ~ cd '/Users/vijaykarthik/Programming/Sem-5/DSA-Exam' && expect run_interactive_demo.exp
+spawn python3 autocomplete_trie.py
+================================================================
+CASE STUDY 27 - SEARCH AUTOCOMPLETE INDEX
+A sample dictionary is already loaded. Choose an option.
+================================================================
+
+---------------- Autocomplete Menu ----------------
+  1  Insert a word
+  2  Search exact word
+  3  Check prefix (startsWith)
+  4  Get suggestions for a prefix
+  5  Delete one occurrence of a word
+  6  Show statistics
+  0  Exit
+---------------------------------------------------
+
+Enter your choice: 4
+Prefix for suggestions: app
+Suggestions (word, frequency), best first:
+  apple  (frequency 12)
+  app  (frequency 8)
+  application  (frequency 5)
+  apply  (frequency 4)
+
+---------------- Autocomplete Menu ----------------
+  1  Insert a word
+  2  Search exact word
+  3  Check prefix (startsWith)
+  4  Get suggestions for a prefix
+  5  Delete one occurrence of a word
+  6  Show statistics
+  0  Exit
+---------------------------------------------------
+
+Enter your choice: 2
+Exact word to search: apple
+search('apple') -> True
+
+---------------- Autocomplete Menu ----------------
+  1  Insert a word
+  2  Search exact word
+  3  Check prefix (startsWith)
+  4  Get suggestions for a prefix
+  5  Delete one occurrence of a word
+  6  Show statistics
+  0  Exit
+---------------------------------------------------
+
+Enter your choice: 0
+Exiting. Thank you!
+➜  DSA-Exam

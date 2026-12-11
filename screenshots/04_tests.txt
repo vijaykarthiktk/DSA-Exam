@@ -1,0 +1,38 @@
+Last login: Tue Dec  8 14:39:05 on ttys000
+➜  ~ cd '/Users/vijaykarthik/Programming/Sem-5/DSA-Exam' && python3 -m unittest test_autocomplete -v
+test_digits_and_symbols_are_rejected (test_autocomplete.TestBoundaryAndInvalidInput.test_digits_and_symbols_are_rejected) ... ok
+test_empty_and_whitespace_input (test_autocomplete.TestBoundaryAndInvalidInput.test_empty_and_whitespace_input) ... ok
+test_non_positive_limit (test_autocomplete.TestBoundaryAndInvalidInput.test_non_positive_limit) ... ok
+test_non_string_input (test_autocomplete.TestBoundaryAndInvalidInput.test_non_string_input) ... ok
+test_prefix_longer_than_any_word (test_autocomplete.TestBoundaryAndInvalidInput.test_prefix_longer_than_any_word) ... ok
+test_single_character_word_and_prefix (test_autocomplete.TestBoundaryAndInvalidInput.test_single_character_word_and_prefix) ... ok
+test_delete_last_occurrence_removes_word_only (test_autocomplete.TestDelete.test_delete_last_occurrence_removes_word_only) ... ok
+test_delete_missing_word (test_autocomplete.TestDelete.test_delete_missing_word) ... ok
+test_delete_one_of_several_occurrences_keeps_word (test_autocomplete.TestDelete.test_delete_one_of_several_occurrences_keeps_word) ... ok
+test_delete_prunes_nodes_and_updates_counts (test_autocomplete.TestDelete.test_delete_prunes_nodes_and_updates_counts) ... ok
+test_inserted_words_are_found (test_autocomplete.TestInsertAndSearch.test_inserted_words_are_found) ... ok
+test_inserting_duplicate_only_increases_frequency (test_autocomplete.TestInsertAndSearch.test_inserting_duplicate_only_increases_frequency) ... ok
+test_prefix_is_not_an_exact_word (test_autocomplete.TestInsertAndSearch.test_prefix_is_not_an_exact_word) ... ok
+test_search_is_case_insensitive (test_autocomplete.TestInsertAndSearch.test_search_is_case_insensitive) ... ok
+test_uninserted_word_is_not_found (test_autocomplete.TestInsertAndSearch.test_uninserted_word_is_not_found) ... ok
+test_words_with_space_hyphen_apostrophe (test_autocomplete.TestInsertAndSearch.test_words_with_space_hyphen_apostrophe) ... ok
+test_thousands_of_words_match_brute_force (test_autocomplete.TestLargeInput.test_thousands_of_words_match_brute_force) ... 
+[large-input] inserted 1680 distinct words in 3.7 ms; trie nodes = 2510
+ok
+test_count_counts_distinct_words_not_insertions (test_autocomplete.TestStartsWith.test_count_counts_distinct_words_not_insertions) ... ok
+test_count_with_prefix (test_autocomplete.TestStartsWith.test_count_with_prefix) ... ok
+test_existing_prefixes (test_autocomplete.TestStartsWith.test_existing_prefixes) ... ok
+test_missing_prefixes (test_autocomplete.TestStartsWith.test_missing_prefixes) ... ok
+test_prefix_equal_to_full_word (test_autocomplete.TestStartsWith.test_prefix_equal_to_full_word) ... ok
+test_equal_frequency_ties_broken_alphabetically (test_autocomplete.TestSuggestionsAndFrequency.test_equal_frequency_ties_broken_alphabetically) ... ok
+test_full_word_is_its_own_suggestion (test_autocomplete.TestSuggestionsAndFrequency.test_full_word_is_its_own_suggestion) ... ok
+test_limit_is_respected (test_autocomplete.TestSuggestionsAndFrequency.test_limit_is_respected) ... ok
+test_no_match_returns_empty_list (test_autocomplete.TestSuggestionsAndFrequency.test_no_match_returns_empty_list) ... ok
+test_sample_trie_app_suggestions (test_autocomplete.TestSuggestionsAndFrequency.test_sample_trie_app_suggestions) ... ok
+test_suggestions_ranked_by_frequency_descending (test_autocomplete.TestSuggestionsAndFrequency.test_suggestions_ranked_by_frequency_descending) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.006s
+
+OK
+➜  DSA-Exam
